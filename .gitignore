@@ -1,0 +1,14 @@
+# local catalog data written by ostrakon
+.ostrakon/
+*.tmp
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# environment
+.env

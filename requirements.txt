@@ -1,0 +1,3 @@
+# Ostrakon needs no third-party runtime dependencies: it is standard library
+# only. pytest is the test runner and is pinned to a released version.
+pytest==9.1.1
