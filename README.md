@@ -31,7 +31,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-`./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. The Full-stack app codebase (22 files) is self-contained — no external services needed to evaluate it. Top-level layout: `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+`./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. The Full-stack app codebase (12 files) is self-contained — no external services needed to evaluate it. Top-level layout: `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Features
 
